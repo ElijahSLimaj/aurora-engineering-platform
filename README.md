@@ -76,4 +76,4 @@ This project is proprietary. All rights reserved.
 
 ```
 Copyright (c) 2024.
-```
+```# aurora-engineering-platform
